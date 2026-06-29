@@ -54,7 +54,7 @@ body {
 
 /* HERO SECTION */
 .hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #6B8E23 0%, #556B2F 100%);
     color: white;
     padding: 6rem 0;
     text-align: center;
@@ -128,7 +128,7 @@ body {
 }
 
 .skill h3 {
-    color: #667eea;
+    color: #6B8E23;
     margin-bottom: 1rem;
 }
 
@@ -163,19 +163,19 @@ body {
 }
 
 .project-card h3 {
-    color: #667eea;
+    color: #6B8E23;
     margin-bottom: 1rem;
 }
 
 .project-card a {
-    color: #667eea;
+    color: #6B8E23;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s;
 }
 
 .project-card a:hover {
-    color: #764ba2;
+    color: #556B2F;
 }
 
 /* CONTACT SECTION */
